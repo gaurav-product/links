@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaurav.OS — Links</title>
+<meta name="claude:search" content="A link-in-bio page for a creator who builds products in public. One dark card list with a neon-green accent: the main portfolio link, one card per reel with its product and status label, deep-dive links and a grid of social profiles, plus a latest-reel card and a recruiter card; each reel card can be opened directly by its number. Similar to a Linktree page.">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Every link from Gaurav.OS reels in one place: portfolio, products, case studies and socials.">
+<meta property="og:title" content="Gaurav.OS — Links">
+<meta property="og:description" content="Building products in public. Every link from the reels, in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#080B09;--card:#10150F;--line:#1E2620;--accent:#B7FF35;--text:#F4F7F4;--muted:#9AA39C}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Space Grotesk",system-ui,sans-serif;min-height:100vh;
+    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:40px 40px;background-position:-1px -1px}
+  .wrap{max-width:520px;margin:0 auto;padding:40px 18px 56px}
+  header{text-align:center;margin-bottom:28px}
+  .logo{font-weight:700;font-size:30px;letter-spacing:-.5px}
+  .logo span{color:var(--accent)}
+  .tag{color:var(--muted);font-size:14px;margin-top:6px}
+  .pill{display:inline-block;margin-top:12px;font-size:11px;letter-spacing:1.5px;border:1px solid var(--accent);color:var(--accent);padding:4px 10px;border-radius:99px}
+  h2{font-size:12px;letter-spacing:2px;color:var(--accent);margin:28px 4px 10px;font-weight:500}
+  a.card,div.card{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 16px;margin-bottom:10px;color:var(--text);text-decoration:none;transition:border-color .15s,transform .15s}
+  a.card:hover,a.card:focus-visible{border-color:var(--accent);transform:translateY(-1px);outline:none}
+  .card.main{border-color:var(--accent);background:linear-gradient(90deg,#16210c,var(--card))}
+  .num{font-size:12px;color:var(--accent);min-width:28px;font-weight:700}
+  .t{flex:1}
+  .t b{display:block;font-weight:500;font-size:15px}
+  .t small{color:var(--muted);font-size:12.5px}
+  .st{font-size:10px;letter-spacing:1px;color:var(--muted);border:1px solid var(--line);padding:3px 7px;border-radius:6px;white-space:nowrap}
+  div.card{opacity:.75}
+  .card:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+  .new{font-size:10px;letter-spacing:1px;background:var(--accent);color:#080B09;padding:3px 7px;border-radius:6px;font-weight:700}
+  .hire{border-style:dashed}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  .socials{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .socials a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;color:var(--text);text-decoration:none;font-size:13px}
+  .socials a:hover{border-color:var(--accent)}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:36px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">GAURAV<span>.OS</span></div>
+    <div class="tag">Building products in public · Product × AI</div>
+    <div class="pill">EVERY LINK FROM THE REELS</div>
+  </header>
+
+  <a class="card main" href="https://gaurav-product.github.io/portfolio/">
+    <span class="num">→</span><span class="t"><b>Portfolio</b><small>All my work, with honest status labels</small></span>
+  </a>
+
+  <a class="card hire" href="https://gaurav-product.github.io/portfolio/">
+    <span class="num">◎</span><span class="t"><b>Hiring for a product role?</b><small>Open Recruiter Mode — short version + CV</small></span></a>
+
+  <h2>LATEST REEL</h2>
+  <a class="card" href="#r06">
+    <span class="num">06</span><span class="t"><b>JOBHUNTER OS</b><small>AI finds jobs. I press Submit.</small></span><span class="new">NEW</span></a>
+
+  <h2>FROM THE REELS</h2>
+  <a class="card" id="r01" href="https://gaurav-product.github.io/portfolio/">
+    <span class="num">01</span><span class="t"><b>Intro — who I am</b><small>Start here: the portfolio</small></span></a>
+  <a class="card" id="r02" href="https://gaurav-product.github.io/portfolio/">
+    <span class="num">02</span><span class="t"><b>GharGyaan</b><small>Self-care + household knowledge PWA</small></span><span class="st">PROTOTYPE</span></a>
+  <a class="card" id="r03" href="https://gaurav-product.github.io/portfolio/">
+    <span class="num">03</span><span class="t"><b>CareConnect</b><small>Post-discharge care record</small></span><span class="st">MVP · NO USERS</span></a>
+  <a class="card" id="r04" href="https://github.com/gaurav-product/aaroh">
+    <span class="num">04</span><span class="t"><b>Aaroh</b><small>Wellness product · code &amp; docs on GitHub</small></span><span class="st">PRE-LAUNCH</span></a>
+  <a class="card" id="r05" href="https://gaurav-product.github.io/portfolio/">
+    <span class="num">05</span><span class="t"><b>Portfolio walkthrough</b><small>Recruiter Mode, RICE calculator, 3D city</small></span></a>
+  <div class="card" id="r06">
+    <span class="num">06</span><span class="t"><b>JOBHUNTER OS</b><small>Runs locally on my PC — no public link yet</small></span><span class="st">PRIVATE</span></div>
+
+  <h2>DEEP DIVES</h2>
+  <a class="card" href="https://github.com/gaurav-product/product-management-case-studies">
+    <span class="num">90</span><span class="t"><b>90 product case studies</b><small>Real companies, all public on GitHub</small></span></a>
+  <a class="card" href="https://www.linkedin.com/newsletters/the-teardown-7488215816266584064/">
+    <span class="num">✉</span><span class="t"><b>The Teardown — weekly newsletter</b><small>One product taken apart every week, on LinkedIn</small></span></a>
+  <a class="card" href="https://github.com/gaurav-product">
+    <span class="num">&lt;/&gt;</span><span class="t"><b>GitHub</b><small>Every build, with READMEs</small></span></a>
+
+  <h2>FOLLOW</h2>
+  <div class="socials">
+    <a href="https://www.instagram.com/gaurav.os">Instagram</a>
+    <a href="https://www.youtube.com/@gauravos.official">YouTube</a>
+    <a href="https://www.linkedin.com/in/gaurav-singh-product">LinkedIn</a>
+    <a href="https://www.threads.com/@gaurav.os">Threads</a>
+    <a href="https://www.facebook.com/gauravos.official">Facebook</a>
+    <a href="https://x.com/gaurav_product">X</a>
+    <a href="https://github.com/gaurav-product">GitHub</a>
+  </div>
+
+  <footer>Gaurav.OS · nothing here is fake — unfinished work is labelled</footer>
+</div>
+</body>
+</html>
